@@ -278,6 +278,7 @@ export default function CFONextGenGame() {
   };
 
   const calculateIncome = () => {
+    if (!path) return 0;
     let base = incomeOverride !== null ? incomeOverride : getIncomeForAge(path, age);
     if (path.id === 'entrepreneur' && base > 0) {
       // Variance for entrepreneur
