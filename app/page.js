@@ -1,5 +1,10 @@
 'use client';
-import CFONextGenGame from '../components/CFONextGenGame';
+import dynamic from 'next/dynamic';
+
+const CFONextGenGame = dynamic(
+  () => import('../components/CFONextGenGame'),
+  { ssr: false }
+);
 
 export default function Home() {
   return <CFONextGenGame />;
